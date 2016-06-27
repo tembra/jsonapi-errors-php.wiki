@@ -1,1 +1,4 @@
 The **JSON API Error PHP** package is meant to provide you, the developer, an easily way to manage your application error codes through JSON API compliant format. While the goal of this package is to remain as flexible as possible it still won't cover all situations and solve all problems.
+
+1. [Installation](https://github.com/tembra/jsonapi-errors-php/wiki/Installation)
+2. [Configuration](https://github.com/tembra/jsonapi-errors-php/wiki/Configuration)
