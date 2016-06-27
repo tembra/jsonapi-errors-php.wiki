@@ -15,3 +15,5 @@ Or you may modify your `composer.json` file and run `composer update` to include
     "tembra/jsonapi-errors-php": "~0.8.0"
 }
 ```
+
+[Configuration →](https://github.com/tembra/jsonapi-errors-php/api/wiki/Configuration)
