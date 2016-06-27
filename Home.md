@@ -1,0 +1,1 @@
+The **JSON API Error PHP** package is meant to provide you, the developer, an easily way to manage your application error codes through JSON API compliant format. While the goal of this package is to remain as flexible as possible it still won't cover all situations and solve all problems.
