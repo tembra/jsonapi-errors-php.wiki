@@ -16,4 +16,4 @@ Or you may modify your `composer.json` file and run `composer update` to include
 }
 ```
 
-[Configuration →](https://github.com/tembra/jsonapi-errors-php/api/wiki/Configuration)
+[Configuration →](https://github.com/tembra/jsonapi-errors-php/wiki/Configuration)
