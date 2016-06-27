@@ -1,5 +1,3 @@
-## Installation
-
 To install this package you will need:
 
 - PHP 5.4.0+
