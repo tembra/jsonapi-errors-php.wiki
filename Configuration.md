@@ -43,4 +43,4 @@ Once this is done the Dingo API will call this callback every time a `Neomerx\Js
 
 Our callback function gets the instance of `Neomerx\JsonApi\Encoder\Encoder` and use it to encode the errors to the JSON API compliant format. So we create a new `Illuminate\Http\JsonResponse` with aproppriate HTTP Status Code. Finally we return a new `Dingo\Api\Http\Response` from that.
 
-[Custom Application Error Codes →](https://github.com/tembra/jsonapi-errors-php/wiki/Custom-Application-Error-Codes)
+[Application Error Codes →](https://github.com/tembra/jsonapi-errors-php/wiki/Application-Error-Codes)
