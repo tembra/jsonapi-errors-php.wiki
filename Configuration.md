@@ -4,7 +4,7 @@ Otherwise if you are using [Laravel/Lumen](https://laravel.com) with [Dingo API]
 
 ### Dingo API
 
-The Dingo API package handle all the errors through exceptions and uses an `errorFormat` property on its config file that defines the error format.
+The Dingo API package handle all the errors through exceptions and uses an `errorFormat` property on its configuration file that defines the error format.
 
 #### Configuring error format
 
@@ -24,7 +24,7 @@ To make all your errors a JSON API compliant format we suggest you to configure 
         ]
     ]
 ```
-This way every single error on your API will be outputed in the JSON API compliant format.
+This way every single error on your API will be output in the JSON API compliant format.
 
 #### Registering a Custom Exception Responses
 
