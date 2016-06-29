@@ -34,6 +34,6 @@ By creating your own class you can have your application codes completely standa
 
 First you need to define a constant to each application error code that you have. Second you need to add to `$errors` static property an associative array with all information about this specific application error code.
 
-This associative array can be compared with the [JSON API Error Object](http://jsonapi.org/format/#error-objects) where each `key` represent a member that Error Object may have. We will discuss this in the next chapter.
+This associative array can be compared with the [JSON API Error Objects](http://jsonapi.org/format/#error-objects) where each `key` represent a member that Error Object may have. We will discuss this in the next chapter.
 
-[← Configuration](https://github.com/tembra/jsonapi-errors-php/wiki/Configuration) | [JSON API Error Object →](https://github.com/tembra/jsonapi-errors-php/wiki/JSON-API-Error-Object)
+[← Configuration](https://github.com/tembra/jsonapi-errors-php/wiki/Configuration) | [JSON API Error Objects →](https://github.com/tembra/jsonapi-errors-php/wiki/JSON-API-Error-Objects)
