@@ -167,3 +167,5 @@ The `meta` member is equivalent to the same `meta` key in this package. It **mus
   'attribute2' => 123
 ]
 ```
+
+[← Application Error Codes](https://github.com/tembra/jsonapi-errors-php/wiki/Application-Error-Codes) | [Raising Application Errors →](https://github.com/tembra/jsonapi-errors-php/wiki/Raising-Application-Errors)
