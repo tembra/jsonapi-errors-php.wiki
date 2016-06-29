@@ -7,4 +7,4 @@
 6. [Errors Functions](https://github.com/tembra/jsonapi-errors-php/wiki/Error-Functions)
 7. [Localization](https://github.com/tembra/jsonapi-errors-php/wiki/Localization)
 8. [Documentation](https://github.com/tembra/jsonapi-errors-php/wiki/Documentation)
-9. [Recomendations](https://github.com/tembra/jsonapi-errors-php/wiki/Recomendations)
+9. [Recommendations](https://github.com/tembra/jsonapi-errors-php/wiki/Recommendations)
