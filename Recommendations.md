@@ -7,6 +7,6 @@ If you misunderstand any concept of this package or simply wants to clarify a do
 
 Use this package with responsibility and have fun.
 
-I hope I have saved you time.
+I hope I have saved you time :)
 
 [← Documentation](https://github.com/tembra/jsonapi-errors-php/wiki/Documentation)
