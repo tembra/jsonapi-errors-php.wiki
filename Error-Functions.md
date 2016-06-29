@@ -1,0 +1,1 @@
+[← Raising Application Errors](https://github.com/tembra/jsonapi-errors-php/wiki/Raising-Application-Errors) | [Localization →](https://github.com/tembra/jsonapi-errors-php/wiki/Localization)
