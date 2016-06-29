@@ -1,4 +1,4 @@
-The JSON API specification **version 1.0** stated that an error object **MAY** have the following members:
+The [JSON API specification](http://jsonapi.org/format/) **version 1.0** stated that an error object **MAY** have the following members:
 
 + `id`: a unique identifier for this particular occurrence of the problem.
 + `links`: a links object containing the following members:
@@ -18,14 +18,14 @@ For each member this package has an equivalent `key` in the associative Error Ob
 
 #### Id
 
-The `id` member is equivalent to the same `id` key on this package. It **may** be an integer or a string.
+The `id` member is equivalent to the same `id` key in this package. It **may** be an integer or a string.
 ```php
 'id' => 'unique-identifier'
 ```
 
 #### Links
 
-The `links` member is equivalent to the same `links` key on this package. It **must** be an associative array that **must** have `href` key and **may** have `meta` key. If `meta` key is provided it must be another associative array representing an object.
+The `links` member is equivalent to the same `links` key in this package. It **must** be an associative array that **must** have `href` key and **may** have `meta` key. If `meta` key is provided it must be another associative array representing an object.
 ```php
 'links' => [
   'href' => 'http://example.com/specific/link/to/the/problem',
@@ -63,7 +63,7 @@ self::PAGE_INVALID_PARAMETER => [
 
 #### Title
 
-The `title` member is equivalent to the same `title` key on this package. It **must** be a string.
+The `title` member is equivalent to the same `title` key in this package. It **must** be a string.
 ```php
 'title' => 'Invalid Parameter'
 ```
@@ -71,7 +71,99 @@ When raising an error that exists on [Application Error Codes](https://github.co
 
 #### Detail
 
-The `detail` member is equivalent to the same `detail` key on this package. It **must** be a string.
+The `detail` member is equivalent to the same `detail` key in this package. It **must** be a string.
 ```php
 'detail' => 'The parameter given is invalid.'
+```
+
+#### Source
+
+The `source` member is equivalent to the `method` key that **may** be used together with the `parameter` key in this package. Both **must** be a string.
+```php
+'method' => 'data'
+```
+```php
+'method' => 'queryParameter',
+'parameter' => 'page'
+```
+
+In the [JSON API specification](http://jsonapi.org/format/) **version 1.0** this member may have a `pointer` and a `parameter` member that will be auto generated according to the `method` and `parameter` provided in this package.
+
+##### Available methods
+
+We can split the available methods in two groups:
+
+1. The methods that **do not** have a `parameter`: `data`, `dataType`, `dataId` and `relationships`.
+2. The methods that **must** have a `parameter`: `dataAttribute`, `relationship`, `relationshipType`, `relationshipId` and `queryParameter`.
+
+Each `method` will generate a specific `source` member that may have `pointer` or `parameter`:
+```php
+'method' => 'data'
+//will output
+"source": {
+  "pointer": "/data"
+}
+
+'method' => 'dataType'
+//will output
+"source": {
+  "pointer": "/data/type"
+}
+
+'method' => 'dataId'
+//will output
+"source": {
+  "pointer": "/data/id"
+}
+
+'method' => 'dataAttribute',
+'parameter' => 'attributeName'
+//will output
+"source": {
+  "pointer": "/data/attributes/attributeName"
+}
+
+'method' => 'relationships'
+//will output
+"source": {
+  "pointer": "/data/relationships"
+}
+
+'method' => 'relationship',
+'parameter' => 'relationshipName'
+//will output
+"source": {
+  "pointer": "/data/relationships/relationshipName"
+}
+
+'method' => 'relationshipType',
+'parameter' => 'relationshipName'
+//will output
+"source": {
+  "pointer": "/data/relationships/relationshipName/type"
+}
+
+'method' => 'relationshipId',
+'parameter' => 'relationshipName'
+//will output
+"source": {
+  "pointer": "/data/relationships/relationshipName/id"
+}
+
+'method' => 'queryParameter',
+'parameter' => 'parameterName'
+//will output
+"source": {
+  "parameter": "parameterName"
+}
+```
+
+#### Meta
+
+The `meta` member is equivalent to the same `meta` key in this package. It **must** be an associative array representing an object.
+```php
+'meta' => [
+  'attribute1' => 'value',
+  'attribute2' => 123
+]
 ```
