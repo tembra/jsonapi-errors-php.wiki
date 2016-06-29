@@ -2,7 +2,7 @@ Raise an application error is as easiest as calling one of static functions that
 
 ### Direct call
 
-If you call a function directly from `Mytdt\JsonApi\Errors\MyJsonApiErrors` means that you don't have an [Application Error Codes](https://github.com/tembra/jsonapi-errors-php/wiki/Application-Error-Codes) class, so you will need to provide the entire associative array that represents a [JSON API Error Object](https://github.com/tembra/jsonapi-errors-php/wiki/JSON-API-Error-Object]).
+If you call a function directly from `Mytdt\JsonApi\Errors\MyJsonApiErrors` means that you don't have an [Application Error Codes](https://github.com/tembra/jsonapi-errors-php/wiki/Application-Error-Codes) class, so you will need to provide the entire associative array that represents a [JSON API Error Objects](https://github.com/tembra/jsonapi-errors-php/wiki/JSON-API-Error-Objects]).
 
 ```php
 MyJsonApiErrors::badRequest([
@@ -43,7 +43,7 @@ AppErrorCodes::internal([
 ]);
 ```
 
-Finally you can **provide/override** any [JSON API Error Object](https://github.com/tembra/jsonapi-errors-php/wiki/JSON-API-Error-Object) member that you **haven't/have** defined on your own class for this particular occurrence of problem you are raising. However keep in mind that some members like `title` **should not** change from occurrence to occurrence of the problem, except for purposes of localization, like stated on [JSON API Error Objects specification](http://jsonapi.org/format/#error-objects) **version 1.0**.
+Finally you can **provide/override** any [JSON API Error Objects](https://github.com/tembra/jsonapi-errors-php/wiki/JSON-API-Error-Objects) member that you **haven't/have** defined on your own class for this particular occurrence of problem you are raising. However keep in mind that some members like `title` **should not** change from occurrence to occurrence of the problem, except for purposes of localization, like stated on [JSON API Error Objects specification](http://jsonapi.org/format/#error-objects) **version 1.0**.
 
 ```php
 AppErrorCodes::internal([
@@ -58,4 +58,4 @@ AppErrorCodes::internal([
 ]);
 ```
 
-[← JSON API Error Object](https://github.com/tembra/jsonapi-errors-php/wiki/JSON-API-Error-Object) | [Error Functions →](https://github.com/tembra/jsonapi-errors-php/wiki/Error-Functions)
+[← JSON API Error Objects](https://github.com/tembra/jsonapi-errors-php/wiki/JSON-API-Error-Objects) | [Error Functions →](https://github.com/tembra/jsonapi-errors-php/wiki/Error-Functions)
