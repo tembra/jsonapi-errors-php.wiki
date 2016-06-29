@@ -30,7 +30,7 @@ class AppErrorCodes extends MyJsonApiErrors
 }
 ```
 
-By creating your own class you can have your application codes completely standardized and also can generate a documentation of them through our package.
+By creating your own class, you can have your application codes completely standardized, generate a documentation of them through our package and also have support for localization.
 
 First you need to define a constant to each application error code that you have. Second you need to add to `$errors` static property an associative array with all information about this specific application error code.
 
