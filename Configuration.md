@@ -26,7 +26,7 @@ To make all your errors a JSON API compliant format we suggest you to configure 
 ```
 This way every single error on your API will be output in the JSON API compliant format.
 
-#### Registering a Custom Exception Responses
+#### Registering a Custom Exception Response
 
 Now we need to customize the response that our exception return, so you need to register a custom error handler.
 ```php
