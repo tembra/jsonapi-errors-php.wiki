@@ -10,7 +10,7 @@ echo MyJsonApiErrors::badRequest([
   ]
 ], false);
 ```
-will output
+will output **as string**
 ```json
 {
   "errors": [
