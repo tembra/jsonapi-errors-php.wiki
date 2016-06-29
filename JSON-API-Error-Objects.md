@@ -47,7 +47,7 @@ MyJsonApiErrors::error(..., 500);
 ```
 In the first code `status` will be `400` equivalent to a HTTP Bad Request Error, and in the second code `status` will be `500` manually given and equivalent to a HTTP Internal Server Error.
 
-These functions will be covered in the next chapter [Raising Application Errors](https://github.com/tembra/jsonapi-errors-php/wiki/Raising-Application-Errors).
+These functions will be covered in the chapter [Error Functions](https://github.com/tembra/jsonapi-errors-php/wiki/Error-Functions).
 
 #### Code
 
