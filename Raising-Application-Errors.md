@@ -43,7 +43,7 @@ AppErrorCodes::internal([
 ]);
 ```
 
-Finally you can **provide/override** any [JSON API Error Object](https://github.com/tembra/jsonapi-errors-php/wiki/JSON-API-Error-Object) member that you **haven't/have** defined on your own class for this particular occurrence of problem you are raising. However keep in mind that some members like `title` **should not** change from occurrence to occurrence of the problem, except for purposes of localization, like stated on [JSON API Error Object specification](http://jsonapi.org/format/#error-objects) **version 1.0**.
+Finally you can **provide/override** any [JSON API Error Object](https://github.com/tembra/jsonapi-errors-php/wiki/JSON-API-Error-Object) member that you **haven't/have** defined on your own class for this particular occurrence of problem you are raising. However keep in mind that some members like `title` **should not** change from occurrence to occurrence of the problem, except for purposes of localization, like stated on [JSON API Error Objects specification](http://jsonapi.org/format/#error-objects) **version 1.0**.
 
 ```php
 AppErrorCodes::internal([
