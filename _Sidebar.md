@@ -5,3 +5,5 @@
 4. [JSON API Error Objects](https://github.com/tembra/jsonapi-errors-php/wiki/JSON-API-Error-Objects)
 5. [Raising Application Errors](https://github.com/tembra/jsonapi-errors-php/wiki/Raising-Application-Errors)
 6. [Errors Functions](https://github.com/tembra/jsonapi-errors-php/wiki/Error-Functions)
+7. [Localization](https://github.com/tembra/jsonapi-errors-php/wiki/Localization)
+8. [Documentation](https://github.com/tembra/jsonapi-errors-php/wiki/Documentation)
